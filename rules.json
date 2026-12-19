@@ -1,0 +1,5 @@
+[
+  {"source": "192.0.2.5/32", "protocol": "*", "port": "*", "action": "deny"},
+  {"source": "192.0.2.0/24", "protocol": "tcp", "port": 443, "action": "allow"},
+  {"source": "2001:db8::/32", "protocol": "udp", "port": 53, "action": "allow"}
+]
